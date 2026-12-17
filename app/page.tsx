@@ -88,7 +88,7 @@ export default function Home() {
         <div className="container-custom">
           <div className="max-w-3xl mx-auto text-center">
             <p className="text-lg text-gray-700 leading-relaxed">
-              Nick Ellis is a Princeton University-educated, Los Angeles-based screenwriter (also known as Nicholas Ellis) with over a decade of experience developing feature films and television projects. He has worked with Vertigo Entertainment, Netflix, Entertainment 360, A+E Studios, Fortitude, and other leading production companies, and currently has three features in active development — including <em>Adidas vs. Puma</em>, a biopic.
+              Nick Ellis is a Princeton University-educated, Los Angeles-based screenwriter with over a decade of experience developing feature films and television projects. He has worked with Vertigo Entertainment, Netflix, Entertainment 360, A+E Studios, Fortitude, and other leading production companies, and currently has three features in active development — including <em>Adidas vs. Puma</em>, a biopic developed with Fortitude International from a story by Rupert Fowler and Oscar nominee Alessandro Camon (THE MESSENGER), with Mark Wahlberg attached to star.
             </p>
             <Link
               href="/about"
