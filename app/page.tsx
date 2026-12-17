@@ -21,7 +21,7 @@ export default function Home() {
 
         {/* Content */}
         <div className="container-custom relative z-10">
-          <div className="max-w-5xl mx-auto text-center">
+          <div className="max-w-7xl mx-auto text-center">
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -79,6 +79,23 @@ export default function Home() {
                 </Link>
               </motion.div>
             </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Bio Section — gives Google keyword-rich text on the homepage */}
+      <section className="py-16 bg-white">
+        <div className="container-custom">
+          <div className="max-w-3xl mx-auto text-center">
+            <p className="text-lg text-gray-700 leading-relaxed">
+              Nick Ellis is a Princeton University-educated, Los Angeles-based screenwriter (also known as Nicholas Ellis) with over a decade of experience developing feature films and television projects. He has worked with Vertigo Entertainment, Netflix, Entertainment 360, A+E Studios, Fortitude, and other leading production companies, and currently has three features in active development — including <em>Adidas vs. Puma</em>, a biopic.
+            </p>
+            <Link
+              href="/about"
+              className="inline-block mt-6 text-sm font-semibold uppercase tracking-widest text-gray-500 hover:text-gray-900 transition-colors duration-300"
+            >
+              Read Full Bio →
+            </Link>
           </div>
         </div>
       </section>

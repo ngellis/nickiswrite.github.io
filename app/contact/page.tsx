@@ -118,7 +118,7 @@ export default function Contact() {
                         onChange={handleChange}
                         required
                         className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300"
-                        placeholder="John Doe"
+                        placeholder=""
                       />
                     </div>
 
@@ -134,7 +134,7 @@ export default function Contact() {
                         onChange={handleChange}
                         required
                         className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300"
-                        placeholder="john@example.com"
+                        placeholder=""
                       />
                     </div>
 
@@ -150,7 +150,7 @@ export default function Contact() {
                         onChange={handleChange}
                         required
                         className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300"
-                        placeholder="Project Inquiry"
+                        placeholder=""
                       />
                     </div>
 
@@ -166,7 +166,7 @@ export default function Contact() {
                         required
                         rows={6}
                         className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300 resize-none"
-                        placeholder="Tell me about your project..."
+                        placeholder=""
                       />
                     </div>
 

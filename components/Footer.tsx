@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { FaInstagram, FaEnvelope, FaFilm } from 'react-icons/fa'
+import { FaInstagram, FaEnvelope, FaFilm, FaLinkedin } from 'react-icons/fa'
 import { motion } from 'framer-motion'
 
 const socialLinks = [
@@ -10,6 +10,18 @@ const socialLinks = [
     icon: FaEnvelope,
     href: '/contact',
     color: 'hover:text-primary',
+  },
+  {
+    name: 'Instagram',
+    icon: FaInstagram,
+    href: 'https://www.instagram.com/nickiswrite/',
+    color: 'hover:text-pink-400',
+  },
+  {
+    name: 'LinkedIn',
+    icon: FaLinkedin,
+    href: 'https://www.linkedin.com/in/nicholas-ellis-b5757b66/',
+    color: 'hover:text-blue-400',
   },
 ]
 
